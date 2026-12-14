@@ -9,19 +9,19 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="topbar"><div class="brand"><span class="brand-icon">🍽️</span> 今天吃什麼？</div><span class="pill">師大美食版 v2.0</span></header>
+  <header class="topbar"><div class="brand"><span class="brand-icon">🍽️</span> 今天吃什麼？</div><span class="pill">師大美食版 v3.0</span></header>
   <main class="shell">
     <section class="hero"><span class="eyebrow">DECIDE LESS · EAT BETTER</span><h1>今天，<span>吃什麼好？</span></h1><p>選好條件，讓我們幫你從符合需求的餐廳中抽出一家。</p></section>
     <section class="layout">
       <div class="panel settings">
-        <div class="section-title"><span class="step">01</span><div><h2>設定你的需求</h2><p>已整理師大校本部周邊 30 家店家</p></div></div>
+        <div class="section-title"><span class="step">01</span><div><h2>設定你的需求</h2><p>收錄師大、古亭及公館商圈共 130 家店家</p></div></div>
         <form id="filter-form">
           <label for="budget">每人預算上限</label>
-          <select id="budget" name="budget"><option value="0">不限預算</option><option value="100">NT$ 100 以內</option><option value="150" selected>NT$ 150 以內</option><option value="200">NT$ 200 以內</option><option value="300">NT$ 300 以內</option></select>
+          <select id="budget" name="budget"><option value="0" selected>不限預算</option><option value="100">NT$ 100 以內</option><option value="150">NT$ 150 以內</option><option value="200">NT$ 200 以內</option><option value="300">NT$ 300 以內</option></select>
           <label for="category">想吃哪一類？</label>
           <select id="category" name="category"><option value="all">都可以</option><option value="台式">台式</option><option value="日式">日式</option><option value="韓式">韓式</option><option value="美式">美式</option><option value="義式">義式</option><option value="火鍋">火鍋</option><option value="中式">中式</option><option value="印度">印度</option><option value="東南亞">東南亞</option><option value="甜點">甜點</option><option value="飲品">飲品</option></select>
           <label for="distance">距離上限 <small>（校本部附近估計）</small></label>
-          <select id="distance" name="distance"><option value="0">不限距離</option><option value="0.5">500 公尺內</option><option value="1" selected>1 公里內</option><option value="2">2 公里內</option><option value="3">3 公里內</option></select>
+          <select id="distance" name="distance"><option value="0" selected>不限距離</option><option value="0.5">500 公尺內</option><option value="1">1 公里內</option><option value="2">2 公里內</option><option value="3">3 公里內</option></select>
           <button class="primary" type="submit">🎲 幫我抽一家</button>
           <p id="match-count" class="hint" role="status" aria-live="polite"></p>
         </form>
@@ -33,7 +33,7 @@
       </div>
     </section>
     <section class="panel favorites-panel"><div class="section-title"><span class="step">03</span><div><h2>我的收藏 <span id="fav-count" class="count">0</span></h2><p>收藏保存在這個瀏覽器，下次開啟還找得到</p></div></div><div id="favorites-list" class="favorites-list"><p class="hint">還沒有收藏的餐廳。</p></div></section>
-    <p class="disclaimer">※ 本網站為課程專題版本。30 家為公開資料中查得到的師大周邊店家；價格、距離僅為測試篩選功能所用的粗估值，並非店家報價或實際路程。營業狀態、地址與菜單請點 Google 地圖再次確認。</p>
+    <p class="disclaimer">※ 本網站為課程專題版本。收錄原有 30 家及新增 100 家公開資料列名店家，部分店家可能已歇業／更名；新增資料的價格、距離未經查核，選擇限制時僅會推薦有參考數字的店家。原有店家的價格與距離為示範估計值。請透過 Google 地圖再次確認營業、地址、菜單與距離。</p>
   </main>
 </body>
 </html>
